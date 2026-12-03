@@ -3,13 +3,13 @@
   <h1>HCT-L · Home Control Technology</h1>
 </div>
 
-<p align="center"><a href="README.md">🇩🇪 Deutsch</a> · <a href="README.en.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a></p>
+[🇩🇪 Deutsch](https://github.com/HCT-L/.github/blob/main/profile/README.md) · [🇬🇧 English](https://github.com/HCT-L/.github/blob/main/profile/README.en.md) · [🇫🇷 Français](https://github.com/HCT-L/.github/blob/main/profile/README.fr.md) · **🇪🇸 Español**
 
 ## MeshMaster: menos cables de control. Modifica los circuitos en pantalla.
 
 Con **MeshMaster**, defines en el software qué luminaria controla un pulsador. Un interruptor puede controlar hoy una luminaria y mañana también iluminar el jardín, sin tender un nuevo cable de control entre esos lugares.
 
-![La misma habitación con dos puntos de mando y una luminaria de techo: cableado convencional frente a alimentación local y órdenes inalámbricas de MeshMaster.](assets/klassisch-und-meshmaster.es.svg)
+[![La misma habitación con dos puntos de mando y una luminaria de techo: cableado convencional frente a alimentación local y órdenes inalámbricas de MeshMaster.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.es.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.es.png)
 
 *La misma habitación, el mismo manejo: ambos pulsadores controlan la misma luminaria. MeshMaster no requiere cables de control entre los pulsadores ni entre el pulsador y la luminaria.*
 
@@ -29,7 +29,7 @@ Con **MeshMaster**, defines en el software qué luminaria controla un pulsador. 
 | **Tres entradas, tres luminarias** | Cada luminaria se controla por separado. También puedes encender las tres al atardecer o apagarlas con un temporizador, sin cablear los interruptores entre sí. |
 | **Iluminación exterior al abrir el portón** | Cuando el portón alcanza el final de carrera abierto, un temporizador activa la iluminación exterior. El atardecer habilita el temporizador y el amanecer lo deshabilita. No se requiere cable de control entre el portón y la luminaria ni un relé temporizado independiente. |
 
-![El atardecer habilita el temporizador, el final de carrera abierto del portón lo activa y el amanecer lo deshabilita; el temporizador controla la luminaria exterior mediante un relé.](assets/tor-licht-timer.es.svg)
+[![El atardecer habilita el temporizador, el final de carrera abierto del portón lo activa y el amanecer lo deshabilita; el temporizador controla la luminaria exterior mediante un relé.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/tor-licht-timer.es.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/tor-licht-timer.es.png)
 
 ### Una red inalámbrica que crece con la instalación
 
