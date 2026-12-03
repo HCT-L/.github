@@ -3,13 +3,13 @@
   <h1>HCT-L · Home Control Technology</h1>
 </div>
 
-<p align="center"><a href="README.md">🇩🇪 Deutsch</a> · <a href="README.en.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a></p>
+[🇩🇪 Deutsch](https://github.com/HCT-L/.github/blob/main/profile/README.md) · **🇬🇧 English** · [🇫🇷 Français](https://github.com/HCT-L/.github/blob/main/profile/README.fr.md) · [🇪🇸 Español](https://github.com/HCT-L/.github/blob/main/profile/README.es.md)
 
 ## MeshMaster: Less control wiring. Change circuits on screen.
 
 With **MeshMaster**, you define in software which light a push button controls. A switch can control one light today and also illuminate the garden tomorrow. There is no need to run a new control cable between these locations.
 
-![The same room with two switches and a ceiling light: conventional control wiring versus MeshMaster power connections and wireless commands.](assets/klassisch-und-meshmaster.en.svg)
+[![The same room with two switches and a ceiling light: conventional control wiring versus MeshMaster power connections and wireless commands.](https://raw.githubusercontent.com/HCT-L/.github/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.en.svg)](https://github.com/HCT-L/.github/blob/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.en.svg)
 
 *Same room, same operation: both buttons control the same light. MeshMaster requires no control cable between the buttons or between a button and the light.*
 
@@ -29,7 +29,7 @@ With **MeshMaster**, you define in software which light a push button controls. 
 | **Three entrances, three lights** | Each light remains individually controllable. You can also switch all three on at sunset or turn them off with a timer, without wiring the switches together. |
 | **Outdoor lighting when the gate opens** | When the gate reaches its open limit, a timer starts the outdoor lighting. Sunset enables the timer; sunrise disables it. No control cable from the gate to the light or separate time relay is required. |
 
-![Sunset enables the timer, the gate open limit triggers it, sunrise disables it; the timer controls the outdoor light via a relay.](assets/tor-licht-timer.en.svg)
+[![Sunset enables the timer, the gate open limit triggers it, sunrise disables it; the timer controls the outdoor light via a relay.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/tor-licht-timer.en.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/tor-licht-timer.en.png)
 
 ### A wireless network that grows with the installation
 
