@@ -1,58 +1,45 @@
 <div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/360344336?v=4" alt="HCT-L logo" width="170" />
-
-# HCT-L
-### Home Control Technology
-
-**Smart home technology. Modular control. Local independence.**
-
-Designing connected solutions for homes and buildings.
-
+  <img src="https://avatars.githubusercontent.com/u/360344336?v=4" alt="Logo von HCT-L" width="128">
+  <h1>HCT-L · Home Control Technology</h1>
 </div>
 
----
+<p align="center"><a href="README.md">🇩🇪 Deutsch</a> · <a href="README.en.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a></p>
 
-## About HCT-L
+## MeshMaster: Weniger Steuerkabel. Schaltungen am Bildschirm ändern.
 
-**HCT-L (Home Control Technology)** develops ideas, hardware and software for practical home and building automation. Our goal is to make intelligent control flexible, understandable and suitable for real installations.
+Welche Leuchte ein Taster schaltet, legst du mit **MeshMaster** in der Software fest. Ein Schalter kann heute eine Leuchte schalten und morgen zusätzlich den Garten beleuchten. Dafür musst du keine neue Steuerleitung zwischen den beiden Stellen ziehen.
 
-## Meet MeshMaster
+![Dasselbe Zimmer mit zwei Schaltstellen und einer Deckenleuchte. Oben verlaufen Steuerleitungen von Wechselschalter zu Wechselschalter und zur Leuchte. Unten sind nur die lokalen Versorgungsanschlüsse eingezeichnet; die Schaltbefehle laufen per Mesh.](assets/klassisch-und-meshmaster.svg)
 
-**MeshMaster** is our modular home automation project. It brings together connected devices, local control and a unified user interface with the goal of making everyday building functions easier to manage.
+*Dasselbe Zimmer, dieselbe Bedienung: Beide Taster schalten dieselbe Leuchte. Bei MeshMaster gibt es dafür keine Steuerleitung zwischen den Tastern oder vom Taster zur Leuchte.*
 
-### What we're working toward
+### So funktioniert die Installation
 
-| Area | Goal |
+1. **Schalten am Verbraucher.** An der Leuchte steht eine feste Stromversorgung zur Verfügung. Ein MeshMaster-Relaismodul schaltet die Leuchte. Eine separate Steuerleitung vom Wandtaster bis zum Relais ist im MeshMaster-Konzept nicht nötig.
+2. **Taster im jeweiligen Bereich erfassen.** Ein Input-Modul erfasst die Signale der angeschlossenen Taster, Schalter oder Sensoren. Auch die Steuerverbindungen zwischen klassischen Wechselschaltern entfallen in einer dafür geplanten Installation.
+3. **Virtuell verbinden.** In **MeshMaster Config** verbindest du Eingänge, Funktionsbausteine und Ausgänge auf einer grafischen Arbeitsfläche. Ein erfolgreicher **Build** prüft die Konfiguration, überträgt sie an die lokale Zentrale und aktiviert sie.
+
+> Virtuelle Leitungen ersetzen Steuerverbindungen, nicht die Stromversorgung, physische Lastleitungen oder elektrische Schutzmaßnahmen. Die Zeichnungen zeigen das Prinzip, keine Anschlusspläne.
+
+### Was sich damit umsetzen lässt
+
+| Beispiel | So arbeitet MeshMaster |
 | --- | --- |
-| 💡 **Lighting** | Convenient switching, schedules and intelligent automation |
-| 🪟 **Shutters & blinds** | Flexible control of compatible motorized shutters and blinds |
-| 🚪 **Gates & entrances** | Integration with compatible gate and entrance controllers |
-| 📡 **Wireless networking** | A cooperative mesh of connected modules |
-| 🧩 **Modular hardware** | Purpose-built input, output and control modules |
-| 📱 **Unified app** | Configuration, visualization and daily control |
-| ⏱️ **Automation** | Customizable control functions and timed actions |
+| **Gartenleuchte vom Haus aus schalten** | Im Garten braucht die Leuchte eine feste Versorgung, ein passendes Relaismodul und Mesh-Empfang. Welcher Taster im Haus sie schaltet, legst du in der Software fest. |
+| **Drei Eingänge, drei Leuchten** | Jede Leuchte bleibt einzeln schaltbar. Zusätzlich kannst du bei Sonnenuntergang alle drei gemeinsam einschalten oder sie per Timer ausschalten lassen. Die Schaltstellen müssen dafür nicht untereinander verkabelt sein. |
+| **Außenlicht beim Öffnen des Tors** | Erreicht das Tor die Endlage „Auf“, startet ein Timer die Außenbeleuchtung. Sonnenuntergang aktiviert den Timer, Sonnenaufgang deaktiviert ihn. Die Logik braucht weder eine Steuerleitung vom Tor zur Leuchte noch ein separates Zeitrelais. |
 
-## Our principles
+![Ablauf: Sonnenuntergang aktiviert den Timer, die Tor-Endlage Auf startet ihn, Sonnenaufgang deaktiviert ihn. Der Timer schaltet über ein Relais die Außenleuchte.](assets/tor-licht-timer.svg)
 
-- **Local-first:** prioritize local operation rather than dependence on external services.
-- **Modular by design:** develop a platform that can grow with new needs.
-- **Practical and reliable:** focus on useful, everyday functions.
-- **Clear user experience:** make complex automation accessible.
-- **Integrated development:** evolve hardware, firmware and software as one system.
+### Ein Funknetz, das mit der Installation wächst
 
-## Development status
+MeshMaster nutzt ein lokales **WLAN-Mesh**. Die Input- und Relaismodule, die ohnehin in der Installation verbaut sind, bilden gemeinsam das Funknetz und geben Nachrichten von Modul zu Modul weiter. **Separate Repeater sind dafür nicht nötig.** So kann das Netz vom Keller bis zum Dachboden und bis zum Außentor reichen, auch wenn dort kein direkter Funkkontakt zur Zentrale besteht. Die tatsächliche Reichweite hängt vom Gebäude und der Verteilung der Module ab. Die lokale Steuerung ist auf Betrieb ohne Cloud-Dienst ausgelegt.
 
-MeshMaster is an **active development project**. The features described here express the platform's goals and development direction; they should not all be interpreted as finished or commercially available products.
+Die Tasterseite ist für **Kleinspannung** ausgelegt. Für das Input‑3 RevC ist eine Versorgung mit **5–12 V DC** vorgesehen; der vollständige Spannungsbereich ist noch nicht freigegeben. Weniger separate Steuerleitungen können Material und Installationsaufwand sparen. Kabelquerschnitte, Schutzleiter und Absicherung richten sich nach der konkreten Installation.
 
-Our source code, internal technical documentation and hardware design files are maintained in **private repositories**. This page intentionally shares only public, high-level information about HCT-L and MeshMaster.
+### Entwicklungsstand
 
----
+HCT-L entwickelt MeshMaster als zusammenhängendes System aus eigenen Modulen, Firmware, lokaler Raspberry-Pi-Zentrale, Android-App und visueller Konfiguration. Einzelne Komponenten und Funktionen werden bereits erprobt. Die gemeinsame Abnahme der Gesamtinstallation, vollständige Hardwarefreigaben und die kommerzielle Verfügbarkeit sind noch nicht bestätigt.
 
-<div align="center">
 
-**HCT-L · Home Control Technology**
-
-*Technology that adapts to your home.*
-
-</div>
+**HCT-L · Belgium** · [info@hct-l.com](mailto:info@hct-l.com)
