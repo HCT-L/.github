@@ -9,7 +9,7 @@
 
 Avec **MeshMaster**, vous définissez dans le logiciel quel luminaire est commandé par un bouton-poussoir. Un interrupteur peut commander un luminaire aujourd'hui et éclairer aussi le jardin demain, sans tirer de nouveau câble de commande entre ces endroits.
 
-[![La même pièce avec deux points de commande et un plafonnier : câblage classique et alimentation locale avec commandes radio MeshMaster.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.fr.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.fr.png)
+[![La même pièce avec deux points de commande et un plafonnier : câblage classique et alimentation locale avec commandes radio MeshMaster.](https://raw.githubusercontent.com/HCT-L/.github/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.fr.svg)](https://github.com/HCT-L/.github/blob/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.fr.svg)
 
 *Même pièce, même utilisation : les deux boutons commandent le même luminaire. MeshMaster ne nécessite aucun câble de commande entre les boutons ni entre un bouton et le luminaire.*
 

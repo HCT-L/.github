@@ -9,7 +9,7 @@
 
 With **MeshMaster**, you define in software which light a push button controls. A switch can control one light today and also illuminate the garden tomorrow. There is no need to run a new control cable between these locations.
 
-[![The same room with two switches and a ceiling light: conventional control wiring versus MeshMaster power connections and wireless commands.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.en.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.en.png)
+[![The same room with two switches and a ceiling light: conventional control wiring versus MeshMaster power connections and wireless commands.](https://raw.githubusercontent.com/HCT-L/.github/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.en.svg)](https://github.com/HCT-L/.github/blob/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.en.svg)
 
 *Same room, same operation: both buttons control the same light. MeshMaster requires no control cable between the buttons or between a button and the light.*
 

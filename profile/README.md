@@ -9,7 +9,7 @@
 
 Welche Leuchte ein Taster schaltet, legst du mit **MeshMaster** in der Software fest. Ein Schalter kann heute eine Leuchte schalten und morgen zusätzlich den Garten beleuchten. Dafür musst du keine neue Steuerleitung zwischen den beiden Stellen ziehen.
 
-[![Dasselbe Zimmer mit zwei Schaltstellen und einer Deckenleuchte. Oben verlaufen Steuerleitungen von Wechselschalter zu Wechselschalter und zur Leuchte. Unten sind nur die lokalen Versorgungsanschlüsse eingezeichnet; die Schaltbefehle laufen per Mesh.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.png)
+[![Dasselbe Zimmer mit zwei Schaltstellen und einer Deckenleuchte. Oben verlaufen Steuerleitungen von Wechselschalter zu Wechselschalter und zur Leuchte. Unten sind nur die lokalen Versorgungsanschlüsse eingezeichnet; die Schaltbefehle laufen per Mesh.](https://raw.githubusercontent.com/HCT-L/.github/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.svg)](https://github.com/HCT-L/.github/blob/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.svg)
 
 *Dasselbe Zimmer, dieselbe Bedienung: Beide Taster schalten dieselbe Leuchte. Bei MeshMaster gibt es dafür keine Steuerleitung zwischen den Tastern oder vom Taster zur Leuchte.*
 

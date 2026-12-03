@@ -9,7 +9,7 @@
 
 Con **MeshMaster**, defines en el software qué luminaria controla un pulsador. Un interruptor puede controlar hoy una luminaria y mañana también iluminar el jardín, sin tender un nuevo cable de control entre esos lugares.
 
-[![La misma habitación con dos puntos de mando y una luminaria de techo: cableado convencional frente a alimentación local y órdenes inalámbricas de MeshMaster.](https://raw.githubusercontent.com/HCT-L/.github/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.es.png)](https://github.com/HCT-L/.github/blob/1ff7d770d8f71e80b903335836a5bf91bced0d1e/profile/assets/klassisch-und-meshmaster.es.png)
+[![La misma habitación con dos puntos de mando y una luminaria de techo: cableado convencional frente a alimentación local y órdenes inalámbricas de MeshMaster.](https://raw.githubusercontent.com/HCT-L/.github/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.es.svg)](https://github.com/HCT-L/.github/blob/ee25c2c3faecfa02a74c9c0c0b7d801bef171d10/profile/assets/room-comparison.es.svg)
 
 *La misma habitación, el mismo manejo: ambos pulsadores controlan la misma luminaria. MeshMaster no requiere cables de control entre los pulsadores ni entre el pulsador y la luminaria.*
 
