@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="796" viewBox="0 0 1240 796" role="img" aria-labelledby="title description" xml:lang="en">
+<title id="title">MeshMaster Multi-Root with three mesh trees</title>
+<desc id="description">One possible layout with three mesh trees. Each tree joins the local network through its root. MeshMaster Server can thus reach devices that have no direct wireless link to the router. Each tree is designed for up to five levels, including the root.</desc>
+<defs>
+  <linearGradient id="lawn" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f0f7ef"/><stop offset="1" stop-color="#e7f2e7"/></linearGradient>
+  <linearGradient id="roof" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f4f8fa"/><stop offset="1" stop-color="#edf4f6"/></linearGradient>
+  <marker id="arrow-A" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .2L8 4.5 0 8.8 1.65 4.5Z" fill="#206fa8"/></marker>
+  <marker id="arrow-G" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .2L8 4.5 0 8.8 1.65 4.5Z" fill="#137b59"/></marker>
+  <marker id="arrow-L" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .2L8 4.5 0 8.8 1.65 4.5Z" fill="#795098"/></marker>
+<marker id="wifi-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7.5" markerHeight="7.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M.1 0 7 4 .1 8 1.6 4Z" fill="#216b9b"/></marker>
+</defs>
+<style>
+  text {font-family:system-ui,-apple-system,"Segoe UI",sans-serif; fill:#263e49}
+  .floor {font-size:15px;font-weight:650;fill:#526974}
+  .label {font-size:15px;font-weight:720}
+  .garden-label {font-size:16px;font-weight:720;fill:#3e6154}
+  .frame {fill:none;stroke:#8da4a6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .inside {fill:none;stroke:#c6d5d9;stroke-width:1.55;stroke-linecap:round}
+  .yard {fill:none;stroke:#b7cdbf;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+  .route {fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .device {stroke:#fff;stroke-width:2.25}
+  .legend {font-size:14px;font-weight:660;fill:#485d68}
+  .route {stroke-width:2.35}
+  .route.backhaul {stroke-width:2.8}
+  .node circle {stroke-width:1.55}
+  text.node-id {text-anchor:middle;dominant-baseline:central;font-size:13px;font-weight:770;fill:#17374a}
+  .comparison-heading {font-size:35px;font-weight:780;letter-spacing:-.7px;fill:#193e50}
+  .wifi-zone {fill:#93bdd7;fill-opacity:.12;stroke:#719db6;stroke-width:2;stroke-dasharray:7 6}
+  .wifi-link {fill:none;stroke-width:1.85;stroke-linecap:round;stroke:#216b9b}
+  .wifi-link.unreachable {stroke:#8b9ca4;stroke-dasharray:5 6;stroke-opacity:.75}
+  .wifi-node circle {stroke-width:1.45}
+  .wifi-alert-text {font-size:15px;font-weight:840;fill:#fff;text-anchor:middle;dominant-baseline:central}
+</style>
+<rect width="1240" height="796" rx="26" fill="#fbfdfc"/>
+<text class="comparison-heading" x="620" y="58" text-anchor="middle">MeshMaster Multi-Root with three mesh trees</text>
+<g transform="translate(60 72)">
+<g transform="translate(78 0)">
+  <path d="M690 438H1054L1082 466H690Z" fill="#eff3ed"/>
+  <path d="M690 461H1082V574H690Z" fill="url(#lawn)"/>
+  <path d="M880 574L933 458L1018 458L1054 574Z" fill="#e1e9e4"/>
+  <path d="M880 574L933 458M1018 458L1054 574" stroke="#c6d3cd" fill="none" stroke-width="1.5"/>
+  <path d="M690 438H920M1024 438H1082M690 574H1082" class="yard"/>
+  <path d="M920 472v-27h104v27m-104-5h104m-92-19v19m14-19v19m14-19v19m15-19v19m15-19v19m16-19v19" class="yard"/>
+  <path d="M763 527q-11-18 7-25 12-14 25 0 17 6 8 25-8 9-40 0Zm56 11q-10-13 4-20 8-12 21-1 16 7 6 22-10 8-31-1Z" fill="#dbeadc" stroke="#c5dac9" stroke-width="1.4"/>
+  <path d="M748 470V445m16 25V445m16 25V445m16 25V445m16 25V445m16 25V445m16 25V445m16 25V445m16 25V445m16 25V445m16 25V445M741 470H920" class="yard" opacity=".8"/>
+  <path d="M82 194L386 61L690 194Z" fill="url(#roof)"/>
+  <path d="M82 194H690V317H82Z" fill="#f3f8f9"/>
+  <path d="M82 317H690V438H82Z" fill="#f2f8f5"/>
+  <path d="M82 438H690V574H82Z" fill="#edf3f5"/>
+  <path d="M82 194L386 61L690 194V574H82ZM82 194H690" class="frame"/>
+  <path d="M82 317H690M82 438H690M241 194V317M398 194V317M552 194V317M348 317V438M529 317V438M242 438V574M398 438V574M553 438V574" class="inside"/>
+  <text x="386" y="115" class="floor" text-anchor="middle">Attic</text>
+  <text x="63" y="260" class="floor" text-anchor="end">Upper floor</text>
+  <text x="63" y="378" class="floor" text-anchor="end">Ground floor</text>
+  <text x="63" y="521" class="floor" text-anchor="end">Basement</text>
+  <text x="877" y="321" class="garden-label" text-anchor="middle">Garden</text>
+
+  <path d="M123 381L101 412" stroke="#779099" stroke-width="2.1" fill="none"/>
+  <path class="route backhaul" d="M141.43 401.28L160.12 483.55" stroke="#795098" marker-start="url(#arrow-L)" marker-end="url(#arrow-L)"/>
+  <path class="route backhaul" d="M143.22 345.19L167.77 262.10" stroke="#206fa8" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/>
+  <path class="route backhaul" d="M164.00 372.79L254.00 372.16" stroke="#137b59" marker-start="url(#arrow-G)" marker-end="url(#arrow-G)"/>
+  <path class="route mesh-link" d="M195.99 240.44L272.01 238.51" stroke="#206fa8" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/>
+  <path class="route mesh-link" d="M186.89 507.19L285.10 517.01" stroke="#795098" marker-start="url(#arrow-L)" marker-end="url(#arrow-L)"/>
+  <path class="route mesh-link" d="M191.85 228.14L293.77 154.69" stroke="#206fa8" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/>
+  <path class="route mesh-link" d="M297.90 374.06L426.09 386.13" stroke="#137b59" marker-start="url(#arrow-G)" marker-end="url(#arrow-G)"/>
+  <path class="route mesh-link" d="M311.94 239.52L442.06 249.48" stroke="#206fa8" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/>
+  <path class="route mesh-link" d="M324.81 521.72L445.19 538.28" stroke="#795098" marker-start="url(#arrow-L)" marker-end="url(#arrow-L)"/>
+  <path class="route mesh-link" d="M329.95 144.44L442.05 152.56" stroke="#206fa8" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/>
+  <path class="route mesh-link" d="M465.84 385.51L601.16 368.49" stroke="#137b59" marker-start="url(#arrow-G)" marker-end="url(#arrow-G)"/>
+  <path class="route mesh-link" d="M481.93 249.33L609.07 238.67" stroke="#206fa8" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/>
+  <path class="route mesh-link" d="M484.42 536.21L607.58 505.79" stroke="#795098" marker-start="url(#arrow-L)" marker-end="url(#arrow-L)"/>
+  <path class="route mesh-link" d="M640.92 367.83L775.08 380.17" stroke="#137b59" marker-start="url(#arrow-G)" marker-end="url(#arrow-G)"/>
+  <path class="route mesh-link" d="M814.75 385.12L952.25 406.88" stroke="#137b59" marker-start="url(#arrow-G)" marker-end="url(#arrow-G)"/>
+  <g class="node node-root"><circle cx="174" cy="241" r="17" fill="#f8d77b" stroke="#947021"/><text x="174" y="241" class="node-id">A</text></g>
+  <g class="node node-relay"><circle cx="292" cy="238" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="292" y="238" class="node-id">B</text></g>
+  <g class="node node-relay"><circle cx="462" cy="251" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="462" y="251" class="node-id">C</text></g>
+  <g class="node node-end"><circle cx="629" cy="237" r="15" fill="#c9e6d4" stroke="#527d62"/><text x="629" y="237" class="node-id">D</text></g>
+  <g class="node node-relay"><circle cx="310" cy="143" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="310" y="143" class="node-id">E</text></g>
+  <g class="node node-end"><circle cx="462" cy="154" r="15" fill="#c9e6d4" stroke="#527d62"/><text x="462" y="154" class="node-id">F</text></g>
+  <g class="node node-root"><circle cx="276" cy="372" r="17" fill="#f8d77b" stroke="#947021"/><text x="276" y="372" class="node-id">G</text></g>
+  <g class="node node-relay"><circle cx="446" cy="388" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="446" y="388" class="node-id">H</text></g>
+  <g class="node node-relay"><circle cx="621" cy="366" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="621" y="366" class="node-id">I</text></g>
+  <g class="node node-relay"><circle cx="795" cy="382" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="795" y="382" class="node-id">J</text></g>
+  <g class="node node-end"><circle cx="972" cy="410" r="15" fill="#c9e6d4" stroke="#527d62"/><text x="972" y="410" class="node-id">K</text></g>
+  <g class="node node-root"><circle cx="165" cy="505" r="17" fill="#f8d77b" stroke="#947021"/><text x="165" y="505" class="node-id">L</text></g>
+  <g class="node node-relay"><circle cx="305" cy="519" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="305" y="519" class="node-id">M</text></g>
+  <g class="node node-relay"><circle cx="465" cy="541" r="15" fill="#b8d7f0" stroke="#49718d"/><text x="465" y="541" class="node-id">N</text></g>
+  <g class="node node-end"><circle cx="627" cy="501" r="15" fill="#c9e6d4" stroke="#527d62"/><text x="627" y="501" class="node-id">O</text></g>
+  <circle cx="101" cy="412" r="5.6" fill="#779099" class="device"/>
+  <g transform="translate(135 373)">
+    <path d="M-17-7V-20m34 13V-20" stroke="#32586a" stroke-width="3" stroke-linecap="round"/>
+    <rect x="-24" y="-8" width="48" height="20" rx="6" fill="#193e50" stroke="#fff" stroke-width="2"/>
+    <path d="M-16 2h3m5 0h3m5 0h3" stroke="#aaddcd" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="111" y="346" class="label" text-anchor="middle">Router</text>
+  <text x="65" y="409" class="floor" text-anchor="end"><tspan x="65">MeshMaster</tspan><tspan x="65" dy="17">Server</tspan></text>
+  <text x="795" y="357" class="label" text-anchor="middle">Garden light</text>
+  <text x="972" y="385" class="label" text-anchor="middle">Driveway gate</text>
+</g>
+<path d="M160 638H1160" stroke="#e1ebe7"/>
+<g transform="translate(295 664)"><path d="M0-5h30" fill="none" stroke="#206fa8" stroke-width="2.25" marker-start="url(#arrow-A)" marker-end="url(#arrow-A)"/><text x="42" class="legend">Mesh tree 1</text></g>
+<g transform="translate(510 664)"><path d="M0-5h30" fill="none" stroke="#137b59" stroke-width="2.25" marker-start="url(#arrow-G)" marker-end="url(#arrow-G)"/><text x="42" class="legend">Mesh tree 2</text></g>
+<g transform="translate(725 664)"><path d="M0-5h30" fill="none" stroke="#795098" stroke-width="2.25" marker-start="url(#arrow-L)" marker-end="url(#arrow-L)"/><text x="42" class="legend">Mesh tree 3</text></g>
+<g transform="translate(308 695)"><circle cy="-5" r="8" fill="#f8d77b" stroke="#947021" stroke-width="1.25"/><text x="29" class="legend">Root node</text></g>
+<g transform="translate(523 695)"><circle cy="-5" r="8" fill="#b8d7f0" stroke="#49718d" stroke-width="1.25"/><text x="29" class="legend">Relay node</text></g>
+<g transform="translate(738 695)"><circle cy="-5" r="8" fill="#c9e6d4" stroke="#527d62" stroke-width="1.25"/><text x="29" class="legend">Leaf node</text></g>
+</g>
+</svg>
