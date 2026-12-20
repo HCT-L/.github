@@ -10,7 +10,7 @@ Wir entwickeln MeshMaster für Gebäude, die sich **lokal und mit einer einzigen
 
 ### Einrichten mit ModulVisual
 
-Nach der Installation ordnen Sie die Geräte in der App ihren Räumen zu. In **ModulVisual** ziehen Sie Taster, Sensoren und Aktoren per Drag-and-drop auf die Arbeitsfläche und verbindest sie mit Funktionsbausteinen. Ein Klick auf **Build** prüft die Konfiguration. Ist der Build erfolgreich, aktiviert die lokale Zentrale die neue Logik, ohne dass Sie die Geräte neu verdrahten müssen.
+Nach der Installation ordnen Sie die Geräte in der App ihren Räumen zu. In **ModulVisual** ziehen Sie Taster, Sensoren und Aktoren per Drag-and-drop auf die Arbeitsfläche und verbinden sie mit Funktionsbausteinen. Ein Klick auf **Build** prüft die Konfiguration. Ist der Build erfolgreich, aktiviert die lokale Zentrale die neue Logik, ohne dass Sie die Geräte neu verdrahten müssen.
 
 ### Licht: Ein Schalter, eine Lampe. Oder viele.
 
