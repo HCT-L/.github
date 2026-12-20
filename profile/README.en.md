@@ -3,18 +3,18 @@
   <h1>HCT-L · Home Control Technology</h1>
 </div>
 
-[Deutsch](https://github.com/HCT-L/.github/blob/main/profile/README.md) · **English** · [Français](https://github.com/HCT-L/.github/blob/main/profile/README.fr.md) · [Español](https://github.com/HCT-L/.github/blob/main/profile/README.es.md)
+[🇩🇪 Deutsch](https://github.com/HCT-L/.github/blob/main/profile/README.md) · **🇬🇧 English** · [🇫🇷 Français](https://github.com/HCT-L/.github/blob/main/profile/README.fr.md) · [🇪🇸 Español](https://github.com/HCT-L/.github/blob/main/profile/README.es.md)
 
-## MeshMaster: Run less cable. More freedom to configure.
+## MeshMaster: When Wi-Fi stops, the mesh carries on.
 
-MeshMaster connects switches, sensors and actuators through a local wireless network. In **MeshMaster Config**, you choose which devices work together. Many functions can be changed without running new control cables.
+MeshMaster connects lighting, heating, shutters and sensors to a local controller. Configure MeshCore modules, supported Zigbee devices and selected Wi-Fi devices together in **ModulVisual**.
 
-**[Open the project website](https://www.hct-l.com/?lang=en)**
+**[Open the interactive website](https://hct-l.com/?lang=en)**
 
-[![Example MeshMaster wireless network with several mesh trees](https://raw.githubusercontent.com/HCT-L/.github/main/profile/assets/meshmaster-network-20261207.en.svg)](https://www.hct-l.com/?lang=en#network)
+[![Example installation using MeshCore, Zigbee and Wi-Fi](https://raw.githubusercontent.com/HCT-L/.github/main/profile/assets/meshmaster-funknetz-20261220.webp)](https://hct-l.com/?lang=en#system)
 
-Modules can pass signals from device to device. Well-placed modules can extend the network into areas the router cannot reach directly. The diagram shows an example layout, not measured coverage.
+The interactive site shows three wireless paths, lighting signals, heating control and examples for renovation and new builds. The diagram is illustrative, not a coverage measurement. Wireless control replaces control links, not power wiring or electrical protection.
 
-HCT-L is a private startup project in development. The website introduces the modules, shows the app setup and includes an interactive lighting demo.
+MeshMaster is in development. Examples illustrate the concept and do not constitute hardware or installation approval.
 
-[info@hct-l.com](mailto:info@hct-l.com) · [HTML source](https://github.com/HCT-L/HCT-L-Company/blob/main/Website/index.html)
+**HCT-L · Belgium** · [info@hct-l.com](mailto:info@hct-l.com)
