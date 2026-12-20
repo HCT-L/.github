@@ -3,18 +3,18 @@
   <h1>HCT-L · Home Control Technology</h1>
 </div>
 
-[Deutsch](https://github.com/HCT-L/.github/blob/main/profile/README.md) · [English](https://github.com/HCT-L/.github/blob/main/profile/README.en.md) · **Français** · [Español](https://github.com/HCT-L/.github/blob/main/profile/README.es.md)
+[🇩🇪 Deutsch](https://github.com/HCT-L/.github/blob/main/profile/README.md) · [🇬🇧 English](https://github.com/HCT-L/.github/blob/main/profile/README.en.md) · **🇫🇷 Français** · [🇪🇸 Español](https://github.com/HCT-L/.github/blob/main/profile/README.es.md)
 
-## MeshMaster: Moins de câbles à tirer. Plus de liberté.
+## MeshMaster: Là où le Wi-Fi s’arrête, le réseau maillé prend le relais.
 
-MeshMaster relie interrupteurs, capteurs et actionneurs via un réseau radio local. Avec **MeshMaster Config**, vous choisissez les appareils qui fonctionnent ensemble. De nombreux scénarios peuvent évoluer sans tirer de nouveaux câbles de commande.
+MeshMaster relie l’éclairage, le chauffage, les volets et les capteurs à une centrale locale. Configurez les modules MeshCore, les appareils Zigbee compatibles et une sélection d’appareils Wi-Fi dans **ModulVisual**.
 
-**[Ouvrir le site du projet](https://www.hct-l.com/?lang=fr)**
+**[Ouvrir le site interactif](https://hct-l.com/?lang=fr)**
 
-[![Exemple de réseau MeshMaster avec plusieurs arbres radio](https://raw.githubusercontent.com/HCT-L/.github/main/profile/assets/meshmaster-network-20261207.fr.svg)](https://www.hct-l.com/?lang=fr#network)
+[![Exemple d’installation avec MeshCore, Zigbee et Wi-Fi](https://raw.githubusercontent.com/HCT-L/.github/main/profile/assets/meshmaster-funknetz-20261220.webp)](https://hct-l.com/?lang=fr#system)
 
-Les modules peuvent relayer les signaux d’un appareil à l’autre. Bien répartis, ils peuvent étendre le réseau à des zones hors de portée directe du routeur. Le schéma illustre un exemple, pas une mesure de couverture.
+Le site interactif présente trois voies de communication sans fil, des signaux lumineux, le chauffage et des exemples de rénovation et de construction neuve. Le schéma est illustratif et ne mesure pas la portée. La radio remplace les liaisons de commande, pas l’alimentation ni les protections électriques.
 
-HCT-L est un projet privé de startup en développement. Le site présente les modules, la configuration dans l’application et une démo interactive d’éclairage.
+MeshMaster est en développement. Les exemples illustrent le principe et ne valent pas homologation du matériel ou de l’installation.
 
-[info@hct-l.com](mailto:info@hct-l.com) · [Code source HTML](https://github.com/HCT-L/HCT-L-Company/blob/main/Website/index.html)
+**HCT-L · Belgium** · [info@hct-l.com](mailto:info@hct-l.com)
